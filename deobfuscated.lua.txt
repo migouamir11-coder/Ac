@@ -1,0 +1,722 @@
+-- This file was generated at discord.gg/syncrypt
+
+(function(p1)
+	local ScreenGui = Instance.new("ScreenGui", p1)
+
+	ScreenGui.IgnoreGuiInset = true
+	ScreenGui.Name = "Lennranda"
+	ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+	local Frame = Instance.new("Frame", ScreenGui)
+
+	Frame.Position = UDim2.new(0.627218962, 0, 0.503345311, 0)
+	Frame.BorderColor3 = Color3.new(0, 0, 0)
+	Frame.Size = UDim2.new(0, 191, 0, 86)
+	Frame.BorderSizePixel = 0
+	Frame.BackgroundColor3 = Color3.new(0.0352941, 0.156863, 0.313726)
+
+	local TextButton = Instance.new("TextButton", Frame)
+
+	TextButton.TextColor3 = Color3.new(1, 1, 1)
+	TextButton.BorderColor3 = Color3.new(0, 0, 0)
+	TextButton.Text = "joiner"
+	TextButton.Font = Enum.Font.Arcade
+	TextButton.Position = UDim2.new(0.0414507762, 0, 0.396989077, 0)
+	TextButton.TextSize = 50
+	TextButton.Size = UDim2.new(0, 177, 0, 50)
+	TextButton.BorderSizePixel = 0
+	TextButton.BackgroundColor3 = Color3.new(0.886275, 0, 0)
+	Instance.new("UICorner", TextButton)
+	Instance.new("UIStroke", TextButton)
+
+	local Script = Instance.new("Script", TextButton)
+
+	Script.Name = "logica"
+
+	local TextLabel = Instance.new("TextLabel", Frame)
+
+	TextLabel.TextColor3 = Color3.new(0, 0.686275, 0.0588235)
+	TextLabel.BorderColor3 = Color3.new(0, 0, 0)
+	TextLabel.Text = "Lenn"
+	TextLabel.Font = Enum.Font.Arcade
+	TextLabel.BackgroundTransparency = 1
+	TextLabel.Position = UDim2.new(-0.0518134721, 0, -0.0860215053, 0)
+	TextLabel.TextSize = 30
+	TextLabel.Size = UDim2.new(0, 128, 0, 50)
+	TextLabel.BorderSizePixel = 0
+	TextLabel.BackgroundColor3 = Color3.new(1, 1, 1)
+	Instance.new("UIStroke", TextLabel)
+	Instance.new("UICorner", Frame)
+
+	local TextLabel2 = Instance.new("TextLabel", Frame)
+
+	TextLabel2.TextColor3 = Color3.new(0.686275, 0, 0)
+	TextLabel2.BorderColor3 = Color3.new(0, 0, 0)
+	TextLabel2.Text = "randa"
+	TextLabel2.Font = Enum.Font.Arcade
+	TextLabel2.BackgroundTransparency = 1
+	TextLabel2.Position = UDim2.new(0.336787552, 0, -0.0860215053, 0)
+	TextLabel2.TextSize = 30
+	TextLabel2.Size = UDim2.new(0, 128, 0, 50)
+	TextLabel2.BorderSizePixel = 0
+	TextLabel2.BackgroundColor3 = Color3.new(1, 1, 1)
+	Instance.new("UIStroke", TextLabel2)
+
+	local Script2 = Instance.new("Script", Frame)
+
+	Script2.Name = "arrastrable"
+
+	local TextButton2 = Instance.new("TextButton", Frame)
+
+	TextButton2.TextColor3 = Color3.new(1, 1, 1)
+	TextButton2.BorderColor3 = Color3.new(0, 0, 0)
+	TextButton2.Text = ">"
+	TextButton2.Font = Enum.Font.Arcade
+	TextButton2.Name = "."
+	TextButton2.Position = UDim2.new(0.91191709, 0, 0.139784947, 0)
+	TextButton2.TextSize = 14
+	TextButton2.Size = UDim2.new(0, 17, 0, 15)
+	TextButton2.BorderSizePixel = 0
+	TextButton2.BackgroundColor3 = Color3.new(0.0588235, 0.341176, 0.462745)
+
+	local Script3 = Instance.new("Script", TextButton2)
+	local Frame2 = Instance.new("Frame", ScreenGui)
+
+	Frame2.Size = UDim2.new(0, 136, 0, 219)
+	Frame2.BackgroundTransparency = 1
+	Frame2.Position = UDim2.new(0.865595937, 0, 0.363777101, 0)
+	Frame2.BorderColor3 = Color3.new(0, 0, 0)
+	Frame2.Name = "Tools"
+	Frame2.BorderSizePixel = 0
+	Frame2.BackgroundColor3 = Color3.new(1, 1, 1)
+
+	local TextButton3 = Instance.new("TextButton", Frame2)
+
+	TextButton3.TextColor3 = Color3.new(1, 1, 1)
+	TextButton3.BorderColor3 = Color3.new(0, 0, 0)
+	TextButton3.Text = "Desync"
+	TextButton3.Font = Enum.Font.Arcade
+	TextButton3.Name = "Desync"
+	TextButton3.Position = UDim2.new(0.0808823556, 0, 0.0319634713, 0)
+	TextButton3.TextSize = 35
+	TextButton3.Size = UDim2.new(0, 125, 0, 40)
+	TextButton3.BorderSizePixel = 0
+	TextButton3.BackgroundColor3 = Color3.new(0.0352941, 0.156863, 0.313726)
+
+	local Script4 = Instance.new("Script", TextButton3)
+
+	Script4.Name = "ANTI HIT"
+
+	local TextButton4 = Instance.new("TextButton", Frame2)
+
+	TextButton4.TextColor3 = Color3.new(1, 1, 1)
+	TextButton4.BorderColor3 = Color3.new(0, 0, 0)
+	TextButton4.Text = "Go To  Best"
+	TextButton4.Font = Enum.Font.Arcade
+	TextButton4.Name = "Go"
+	TextButton4.Position = UDim2.new(0.0808823556, 0, 0.231625631, 0)
+	TextButton4.TextSize = 20
+	TextButton4.Size = UDim2.new(0, 125, 0, 40)
+	TextButton4.BorderSizePixel = 0
+	TextButton4.BackgroundColor3 = Color3.new(0.0352941, 0.156863, 0.313726)
+
+	local TextButton5 = Instance.new("TextButton", Frame2)
+
+	TextButton5.TextColor3 = Color3.new(1, 1, 1)
+	TextButton5.BorderColor3 = Color3.new(0, 0, 0)
+	TextButton5.Text = "inf jump"
+	TextButton5.Font = Enum.Font.Arcade
+	TextButton5.Name = "inf jump"
+	TextButton5.Position = UDim2.new(0.0808823556, 0, 0.452086002, 0)
+	TextButton5.TextSize = 20
+	TextButton5.Size = UDim2.new(0, 125, 0, 40)
+	TextButton5.BorderSizePixel = 0
+	TextButton5.BackgroundColor3 = Color3.new(0.0352941, 0.156863, 0.313726)
+
+	local Script5 = Instance.new("Script", TextButton5)
+
+	Script5.Name = "INFINITE JUMP"
+
+	local TextButton6 = Instance.new("TextButton", Frame2)
+
+	TextButton6.TextColor3 = Color3.new(1, 1, 1)
+	TextButton6.BorderColor3 = Color3.new(0, 0, 0)
+	TextButton6.Text = "Steal floor"
+	TextButton6.Font = Enum.Font.Arcade
+	TextButton6.Name = "steal"
+	TextButton6.Position = UDim2.new(0.0808823556, 0, 0.662131667, 0)
+	TextButton6.TextSize = 20
+	TextButton6.Size = UDim2.new(0, 125, 0, 40)
+	TextButton6.BorderSizePixel = 0
+	TextButton6.BackgroundColor3 = Color3.new(0.0352941, 0.156863, 0.313726)
+	spawn(function()
+		local v17 = Script
+		local HttpService = game:GetService("HttpService")
+		local TeleportService = game:GetService("TeleportService")
+		local LocalPlayer = game:GetService("Players").LocalPlayer
+		local Parent = v17.Parent
+		local PlaceId = game.PlaceId
+
+		local function v23()
+			local t1 = {}
+			local t2 = { pcall(function()
+					local v26 = "https://games.roblox.com/v1/games/" .. PlaceId .. "/servers/Public?sortOrder=Desc&limit=100"
+					local data = HttpService:JSONDecode((game:HttpGet(v26)))
+					local data2
+
+					if data then
+						data2 = data.data
+					else
+						data2 = data
+					end
+
+					if not data2 then
+						return
+					end
+
+					for _, v in pairs(data.data) do
+						if v.playing >= v.maxPlayers then
+							local v31 = t1
+							local id = v.id
+
+							table.insert(v31, id)
+						end
+					end
+				end) }
+			local v33 = t2[2]
+
+			if t2[1] then
+				return t1
+			else
+				warn("Error al obtener servidores: ", v33)
+
+				return {}
+			end
+		end
+
+		Parent.MouseButton1Click:Connect(function()
+			local v34 = v23()
+
+			if #v34 == 0 then
+				warn("No se encontraron servidores llenos")
+
+				return
+			end
+
+			local v35 = #v34
+
+			for i = 1, math.min(10, v35) do
+				local v37 = nil
+
+				local function v38()
+					TeleportService:TeleportToPlaceInstance(PlaceId, v37, LocalPlayer)
+				end
+
+				v37 = v34[i]
+
+				local t3 = { pcall(v38) }
+				local v40 = t3[2]
+
+				if not t3[1] then
+					warn("Intento #" .. i .. " falló: " .. tostring(v40))
+				end
+
+				task.wait(1)
+			end
+		end)
+	end)
+	spawn(function()
+		local Parent = Script2.Parent
+		local UserInputService = game:GetService("UserInputService")
+		local u43 = false
+		local Position = nil
+		local Position2 = nil
+
+		local function v46(input)
+			if not (input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch) then
+				return
+			end
+
+			u43 = true
+			Position = input.Position
+			Position2 = Parent.Position
+		end
+		local function v47(input)
+			if not u43 then
+				return
+			end
+
+			local v48 = input.Position - Position
+
+			Parent.Position = UDim2.new(Position2.X.Scale, Position2.X.Offset + v48.X, Position2.Y.Scale, Position2.Y.Offset + v48.Y)
+		end
+
+		Parent.InputBegan:Connect(v46)
+		Parent.InputChanged:Connect(v47)
+		UserInputService.InputEnded:Connect(function(input)
+			local _ = input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch
+		end)
+	end)
+	spawn(function()
+		local Parent = Script3.Parent
+		local Tools = Parent.Parent:WaitForChild("Tools")
+
+		Tools.Visible = false
+		Parent.MouseButton1Click:Connect(function()
+			Tools.Visible = not Tools.Visible
+		end)
+	end)
+	spawn(function()
+		local v52 = Script4
+		local Players = game:GetService("Players")
+
+		game:GetService("RunService")
+
+		local game_ = game
+		local v55 = game_.GetService(game_, "ReplicatedStorage")
+		local LocalPlayer = Players.LocalPlayer
+
+		LocalPlayer:WaitForChild("PlayerGui")
+
+		local Parent = v52.Parent
+		local u58 = false
+		local u59 = false
+		local u60 = false
+		local connection = nil
+		local t4 = {}
+		local t5 = {}
+
+		local function v64(p2)
+			if not (not p2 or t5[p2]) then
+				local Highlight = Instance.new("Highlight")
+
+				Highlight.FillColor = Color3.fromRGB(47, 255, 0)
+				Highlight.OutlineColor = Color3.fromRGB(255, 50, 50)
+				Highlight.FillTransparency = 0.5
+				Highlight.OutlineTransparency = 0
+				Highlight.Parent = p2
+				t5[p2] = Highlight
+			end
+		end
+		local function v66(p3)
+			if not (p3 and p3.Parent) then
+				return
+			end
+
+			local Humanoid = p3:FindFirstChildOfClass("Humanoid")
+
+			if not Humanoid then
+				return
+			end
+
+			local maxHealth = nil
+
+			local function v69()
+				Humanoid.MaxHealth = maxHealth
+				Humanoid.Health = maxHealth
+			end
+
+			maxHealth = 1000000000
+			pcall(v69)
+
+			if t4[p3] then
+				local v70 = t4[p3]
+				local v71
+
+				if v70 then
+					v71 = typeof(v70) == "RBXScriptConnection"
+				else
+					v71 = v70
+				end
+
+				if v71 then
+					pcall(function()
+						v70:Disconnect()
+					end)
+				end
+			end
+
+			t4[p3] = Humanoid.HealthChanged:Connect(function()
+				pcall(function()
+					if not (Humanoid.Health < Humanoid.MaxHealth) then
+						return
+					end
+
+					Humanoid.Health = Humanoid.MaxHealth
+				end)
+			end)
+
+			if not p3:FindFirstChildOfClass("ForceField") then
+				local ForceField = Instance.new("ForceField")
+
+				ForceField.Visible = false
+				ForceField.Parent = p3
+			end
+
+			v64(p3)
+			pcall(function()
+				Humanoid:SetStateEnabled(Enum.HumanoidStateType.Dead, false)
+				Humanoid:SetStateEnabled(Enum.HumanoidStateType.Physics, false)
+			end)
+
+			if not p3.SetAttribute then
+				return
+			end
+
+			pcall(function()
+				p3:SetAttribute("isInvul", true)
+			end)
+		end
+		local function v73(p4)
+			if not p4 then
+				return
+			end
+
+			if t4[p4] then
+				local v74 = t4[p4]
+				local v75
+
+				if v74 then
+					v75 = typeof(v74) == "RBXScriptConnection"
+				else
+					v75 = v74
+				end
+
+				if v75 then
+					pcall(function()
+						v74:Disconnect()
+					end)
+				end
+
+				t4[p4] = nil
+			end
+
+			local v76, v77, v78 = ipairs(p4:GetChildren())
+
+			while true do
+				local v79
+
+				v78, v79 = v76(v77, v78)
+
+				if not v78 then
+					break
+				end
+
+				if v79:IsA("ForceField") then
+					pcall(function()
+						v79:Destroy()
+					end)
+				end
+			end
+
+			local Humanoid = p4:FindFirstChildOfClass("Humanoid")
+
+			if Humanoid then
+				pcall(function()
+					Humanoid:SetStateEnabled(Enum.HumanoidStateType.Dead, true)
+					Humanoid:SetStateEnabled(Enum.HumanoidStateType.Physics, true)
+					Humanoid.MaxHealth = 100
+
+					if not (Humanoid.Health > 100) then
+						return
+					end
+
+					Humanoid.Health = 100
+				end)
+			end
+
+			local v81 = t5[p4]
+
+			if v81 then
+				pcall(function()
+					v81:Destroy()
+				end)
+				t5[p4] = nil
+			end
+
+			if not p4.SetAttribute then
+				return
+			end
+
+			pcall(function()
+				p4:SetAttribute("isInvul", false)
+			end)
+		end
+		local function v82(p5)
+			local Backpack = LocalPlayer:FindFirstChildOfClass("Backpack")
+
+			if Backpack then
+				local QuantumCloner = Backpack:FindFirstChild("Quantum Cloner")
+				local Character
+
+				if QuantumCloner then
+					Character = LocalPlayer.Character
+
+					if Character then
+						Character = LocalPlayer.Character:FindFirstChildOfClass("Humanoid")
+					end
+				else
+					Character = QuantumCloner
+				end
+
+				if Character then
+					LocalPlayer.Character:FindFirstChildOfClass("Humanoid"):EquipTool(QuantumCloner)
+				end
+			end
+
+			local REUseItem = v55:WaitForChild("Packages"):WaitForChild("Net"):FindFirstChild("RE/UseItem")
+
+			if REUseItem then
+				REUseItem:FireServer()
+			end
+
+			local REQuantumClonerOnTeleport = v55:WaitForChild("Packages"):WaitForChild("Net"):FindFirstChild("RE/QuantumCloner/OnTeleport")
+
+			if REQuantumClonerOnTeleport then
+				REQuantumClonerOnTeleport:FireServer()
+			end
+
+			local UserId = LocalPlayer.UserId
+			local v89 = tostring(UserId) .. "_Clone"
+
+			connection = workspace.ChildAdded:Connect(function(child)
+				local v90 = child.Name == v89
+
+				if v90 then
+					v90 = child:IsA("Model")
+				end
+
+				if not v90 then
+					return
+				end
+
+				pcall(function()
+					v66(child)
+				end)
+
+				local Character = LocalPlayer.Character
+
+				if Character then
+					local function v92()
+						v66(Character)
+					end
+
+					pcall(v92)
+				end
+
+				local v93 = connection
+				local v94
+
+				if v93 then
+					v94 = typeof(v93) == "RBXScriptConnection"
+				else
+					v94 = v93
+				end
+
+				if v94 then
+					pcall(function()
+						v93:Disconnect()
+					end)
+				end
+
+				connection = nil
+
+				if not p5 then
+					return
+				end
+
+				pcall(p5)
+			end)
+		end
+		local function v95()
+			local Character = LocalPlayer.Character
+
+			if Character then
+				v73(Character)
+			end
+
+			local workspace_ = workspace
+			local UserId = LocalPlayer.UserId
+			local v99 = workspace_:FindFirstChild(tostring(UserId) .. "Clone")
+
+			if v99 then
+				v73(v99)
+				pcall(function()
+					v99:Destroy()
+				end)
+			end
+
+			local v100 = connection
+			local v101
+
+			if v100 then
+				v101 = typeof(v100) == "RBXScriptConnection"
+			else
+				v101 = v100
+			end
+
+			if not v101 then
+				return
+			end
+
+			pcall(function()
+				v100:Disconnect()
+			end)
+		end
+		local function v102()
+			v95()
+
+			if u60 then
+				pcall(function()
+					if not setfflag then
+						return
+					end
+
+					setfflag("WorldStepMax", "1")
+				end)
+			end
+
+			u58 = false
+			u59 = false
+
+			if LocalPlayer.Character then
+				v73(LocalPlayer.Character)
+			end
+
+			for k, _ in pairs(t5) do
+				local v105 = t5[k]
+
+				if v105 then
+					pcall(function()
+						v105:Destroy()
+					end)
+					t5[k] = nil
+				end
+			end
+
+			Parent.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+		end
+
+		Parent.MouseButton1Click:Connect(function()
+			if u58 then
+				v102()
+
+				return
+			end
+
+			if u59 then
+				return
+			end
+
+			if not u60 then
+				u60 = true
+				pcall(function()
+					if not setfflag then
+						return
+					end
+
+					setfflag("WorldStepMax", "-99999999999999")
+				end)
+			end
+
+			task.wait(0.1)
+			v82(function()
+				if not u60 then
+					u58 = true
+					Parent.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+
+					return
+				end
+
+				pcall(function()
+					if not setfflag then
+						return
+					end
+
+					setfflag("WorldStepMax", "1")
+				end)
+				u58 = true
+				Parent.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+			end)
+		end)
+		LocalPlayer.CharacterAdded:Connect(function()
+			task.wait(0.3)
+
+			local workspace_ = workspace
+			local UserId = LocalPlayer.UserId
+			local v108 = workspace_:FindFirstChild(tostring(UserId) .. "_Clone")
+
+			if not v108 then
+				return
+			end
+
+			v73(v108)
+			pcall(function()
+				v108:Destroy()
+			end)
+		end)
+		LocalPlayer.CharacterRemoving:Connect(function(character)
+			local v109 = nil
+
+			local function v110()
+				v73(v109)
+			end
+
+			v109 = character
+			pcall(v110)
+		end)
+	end)
+	spawn(function()
+		local v111 = Script5
+		local Players = game:GetService("Players")
+		local UserInputService = game:GetService("UserInputService")
+		local LocalPlayer = Players.LocalPlayer
+		local Parent = v111.Parent
+		local u116 = false
+		local BackgroundColor3 = Parent.BackgroundColor3
+
+		Parent.MouseButton1Click:Connect(function()
+			u116 = not u116
+
+			if u116 then
+				Parent.BackgroundColor3 = Color3.fromRGB(84, 204, 5)
+				print("Infinite Jump activado ✅")
+			else
+				Parent.BackgroundColor3 = BackgroundColor3
+				print("Infinite Jump desactivado ❌")
+			end
+		end)
+
+		local function v118()
+			local Character = u116
+
+			if Character then
+				Character = LocalPlayer.Character
+
+				if Character then
+					Character = LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+				end
+			end
+
+			if not Character then
+				return
+			end
+
+			local HumanoidRootPart = LocalPlayer.Character.HumanoidRootPart
+			local Humanoid = LocalPlayer.Character:FindFirstChild("Humanoid")
+
+			if Humanoid then
+				Humanoid = tick() - 0 >= 0.1
+			end
+
+			if not Humanoid then
+				return
+			end
+
+			tick()
+			HumanoidRootPart.Velocity = Vector3.new(HumanoidRootPart.Velocity.X, 50, HumanoidRootPart.Velocity.Z)
+		end
+
+		UserInputService.JumpRequest:Connect(v118)
+	end)
+end)(game.CoreGui)
